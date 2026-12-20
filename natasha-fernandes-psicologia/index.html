@@ -90,10 +90,10 @@ h1 em{font-style:italic;color:var(--gold);font-weight:500}
 .facts b{display:block;font:600 1.9rem/1.1 var(--display);color:var(--green)}
 .facts span{font-size:.85rem;color:var(--muted)}
 .portrait{position:relative;justify-self:center;width:min(100%,420px)}
-.arch{aspect-ratio:4/5;border-radius:999px 999px 28px 28px;background:linear-gradient(160deg,var(--green-2),var(--green) 60%,#17302a);position:relative;overflow:hidden;display:grid;place-items:center;box-shadow:0 30px 60px -28px rgba(31,64,54,.6)}
+.arch{aspect-ratio:2/3;border-radius:999px 999px 28px 28px;background:linear-gradient(160deg,var(--green-2),var(--green) 60%,#17302a);position:relative;overflow:hidden;display:grid;place-items:center;box-shadow:0 30px 60px -28px rgba(31,64,54,.6)}
 .arch::before{content:"";position:absolute;inset:14px;border:1px solid rgba(255,255,255,.28);border-radius:999px 999px 18px 18px}
 .arch span{font:500 7rem/1 var(--display);color:rgba(255,255,255,.9);letter-spacing:.02em}
-.arch img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.arch img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 8%}
 .float-card{position:absolute;left:-28px;bottom:36px;background:#fff;border-radius:16px;padding:16px 20px;max-width:250px;box-shadow:0 18px 40px -18px rgba(0,0,0,.35)}
 .float-card b{display:block;font:600 1.2rem var(--display);color:var(--green)}
 .float-card small{font-size:.85rem;color:var(--muted);line-height:1.4;display:block}
@@ -160,6 +160,11 @@ h1 em{font-style:italic;color:var(--gold);font-weight:500}
 .perks{list-style:none;display:grid;gap:12px;margin-top:26px}
 .perks li{display:flex;gap:12px;align-items:flex-start}
 .perks svg{flex:none;margin-top:4px;color:var(--green)}
+.price{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:30px;background:var(--green);color:#fff;border-radius:20px;padding:20px 26px}
+.price small{display:block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:#d8b987;font-weight:600}
+.price b{font:600 2rem/1.1 var(--display)}
+.price b span{font-size:1rem;font-family:var(--body);font-weight:500;opacity:.8}
+.price .x{font:400 1.6rem var(--display);opacity:.6}
 .form{background:#fff;border-radius:26px;padding:clamp(24px,4vw,40px);box-shadow:0 30px 60px -36px rgba(31,64,54,.55);border:1px solid var(--line)}
 .form h3{margin-bottom:6px}
 .form > p{color:var(--muted);font-size:.94rem;margin-bottom:22px}
@@ -192,8 +197,7 @@ textarea{min-height:84px;resize:vertical}
 .about{background:var(--sand-2)}
 .a-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(28px,6vw,80px);align-items:center}
 .a-photo{position:relative;justify-self:center;width:min(100%,360px)}
-.a-photo .arch{border-radius:999px;aspect-ratio:1;}
-.a-photo .arch::before{border-radius:999px}
+.a-photo .arch{aspect-ratio:4/5}
 .a-photo .arch span{font-size:6rem}
 .about p{color:var(--muted);margin-top:18px}
 .chips{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 18px}
@@ -348,8 +352,15 @@ footer .safe strong{color:#fff}
       <ul class="perks">
         <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg><span>Grupo pequeno, com sigilo e combinados claros desde o primeiro encontro.</span></li>
         <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg><span>Conversa inicial para entender se o grupo é o melhor formato para você.</span></li>
-        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg><span>Valores, datas e horários combinados diretamente com você, sem compromisso.</span></li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg><span>Datas e horários combinados diretamente com você, sem compromisso na conversa inicial.</span></li>
       </ul>
+      <div class="price" aria-label="Investimento">
+        <div><small>Investimento</small><b>R$ 250<span>/mês</span></b></div>
+        <div class="x">×</div>
+        <div><small>Duração</small><b>3 meses</b></div>
+        <div class="x">=</div>
+        <div><small>Total</small><b>R$ 750</b></div>
+      </div>
     </div>
 
     <div class="form" id="formBox">
@@ -434,6 +445,7 @@ footer .safe strong{color:#fff}
       <details><summary>O grupo de apoio substitui a terapia individual?</summary><p>Não. Ele é um complemento, com foco em psicoeducação e prática de ferramentas. Se for necessário um acompanhamento individual ou psiquiátrico, eu oriento.</p></details>
       <details><summary>O que é compartilhado no grupo fica em sigilo?</summary><p>Sim. O sigilo é um dos combinados do grupo, e cada participante compartilha apenas o que se sentir confortável em dividir.</p></details>
       <details><summary>Preciso falar o tempo todo?</summary><p>Não. Há momentos de partilha direcionada, mas você decide o quanto quer falar. Ouvir também faz parte do processo.</p></details>
+      <details><summary>Quanto custa participar?</summary><p>O investimento é de R$ 250 por mês durante os 3 meses do grupo, somando R$ 750. Na conversa inicial combinamos a forma de pagamento.</p></details>
       <details><summary>O que é uma turma-piloto?</summary><p>É a primeira turma de um grupo, reduzida a 7 participantes, para acompanhar cada pessoa de perto e ajustar o percurso com o que o grupo trouxer.</p></details>
       <details><summary>Como funciona o grupo de pais atípicos?</summary><p>Cada encontro começa com um momento de acolhimento para você, segue com estratégias práticas de manejo e termina com troca entre os pais e um plano de ação para casa.</p></details>
       <details><summary>O grupo serve para emergências?</summary><p>Não. Em crise ou risco de vida, procure o CVV pelo 188 (24 horas), o SAMU pelo 192 ou o pronto atendimento mais próximo.</p></details>
@@ -460,7 +472,7 @@ footer .safe strong{color:#fff}
       <div>
         <b>Natasha Fernandes</b>
         Psicóloga clínica · TCC · CRP 06/189300<br>
-        Atendimento a adolescentes e adultos e grupos de apoio.
+        Atendimento a adolescentes e adultos e grupos de apoio.<br>WhatsApp (11) 98849-0513
       </div>
       <div class="safe"><strong>Em crise ou risco de vida?</strong> Ligue para o CVV (188, 24 horas), para o SAMU (192) ou procure o pronto atendimento mais próximo. Os grupos de apoio não são serviço de emergência.</div>
     </div>
@@ -475,8 +487,8 @@ footer .safe strong{color:#fff}
 
 <script>
 /* ===== CONFIGURAÇÃO (trocar antes de publicar no domínio) ===== */
-const WHATSAPP = "5500000000000"; // DDI+DDD+número, só dígitos. Ex.: 5511999999999
-const WHATSAPP_VISIVEL = "(00) 00000-0000";
+const WHATSAPP = "5511988490513"; // DDI+DDD+número, só dígitos. Ex.: 5511999999999
+const WHATSAPP_VISIVEL = "(11) 98849-0513";
 const PHOTO = "natasha.jpg";
 
 /* ===== DADOS DOS GRUPOS (fonte: PDFs dos protocolos) ===== */
@@ -524,7 +536,7 @@ grid.innerHTML = GRUPOS.map(g => `
     <h3>${g.nome}</h3>
     <p>${g.desc}</p>
     <div class="g-for"><b>Para quem é</b>${g.para}</div>
-    <div class="g-meta"><span><b>12</b> semanas</span><span><b>90</b> min por encontro</span></div>
+    <div class="g-meta"><span><b>12</b> semanas</span><span><b>90</b> min por encontro</span><span><b>R$ 250</b>/mês</span></div>
     <button class="g-toggle" aria-expanded="false" aria-controls="path-${g.id}">Ver o percurso das 12 semanas <span aria-hidden="true">+</span></button>
     <div class="path" id="path-${g.id}">
       ${g.fases.map(f => `<div class="phase"><h4>${f[0]}</h4><ol>${f[1].map(s => `<li><b>S${s[0]}</b>${s[1]}</li>`).join("")}</ol></div>`).join("")}
