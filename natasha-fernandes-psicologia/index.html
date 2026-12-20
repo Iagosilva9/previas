@@ -451,7 +451,7 @@ footer .safe strong{color:#fff}
       <details><summary>O grupo de apoio substitui a terapia individual?</summary><p>Não. Ele é um complemento, com foco em psicoeducação e prática de ferramentas. Se for necessário um acompanhamento individual ou psiquiátrico, eu oriento.</p></details>
       <details><summary>O que é compartilhado no grupo fica em sigilo?</summary><p>Sim. O sigilo é um dos combinados do grupo, e cada participante compartilha apenas o que se sentir confortável em dividir.</p></details>
       <details><summary>Preciso falar o tempo todo?</summary><p>Não. Há momentos de partilha direcionada, mas você decide o quanto quer falar. Ouvir também faz parte do processo.</p></details>
-      <details><summary>Quanto custa participar?</summary><p>O investimento é de R$ 250 por mês durante os 3 meses do grupo, somando R$ 750. Na conversa inicial combinamos a forma de pagamento.</p></details>
+      <details><summary>Quanto custa participar?</summary><p>O investimento é de R$ 250 por mês durante os 3 meses do grupo, somando R$ 750. O valor é o mesmo nos três grupos. Na conversa inicial combinamos a forma de pagamento.</p></details>
       <details><summary>Quantas pessoas participam da turma?</summary><p>A turma aberta é a do Fundamentos da Calma e tem 7 vagas, para acompanhar cada pessoa de perto. Os demais grupos abrem em seguida, e você pode entrar na lista de espera.</p></details>
       <details><summary>Como funciona o grupo de pais atípicos?</summary><p>Cada encontro começa com um momento de acolhimento para você, segue com estratégias práticas de manejo e termina com troca entre os pais e um plano de ação para casa.</p></details>
       <details><summary>O grupo serve para emergências?</summary><p>Não. Em crise ou risco de vida, procure o CVV pelo 188 (24 horas), o SAMU pelo 192 ou o pronto atendimento mais próximo.</p></details>
@@ -543,7 +543,7 @@ grid.innerHTML = GRUPOS.map(g => `
     <h3>${g.nome}</h3>
     <p>${g.desc}</p>
     <div class="g-for"><b>Para quem é</b>${g.para}</div>
-    <div class="g-meta"><span><b>12</b> semanas</span><span><b>90</b> min por encontro</span>${g.status==="piloto"?"<span><b>R$ 250</b>/mês</span>":""}</div>
+    <div class="g-meta"><span><b>12</b> semanas</span><span><b>90</b> min por encontro</span><span><b>R$ 250</b>/mês</span></div>
     <button class="g-toggle" aria-expanded="false" aria-controls="path-${g.id}">Ver o percurso das 12 semanas <span aria-hidden="true">+</span></button>
     <div class="path" id="path-${g.id}">
       ${g.fases.map(f => `<div class="phase"><h4>${f[0]}</h4><ol>${f[1].map(s => `<li><b>S${s[0]}</b>${s[1]}</li>`).join("")}</ol></div>`).join("")}
